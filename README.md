@@ -449,3 +449,5 @@ The developers are not responsible for any legal decisions made based on this sy
 ![Legal](https://img.shields.io/badge/Legal-Compliant-purple)
 
 </div>
+#   W o r k i n g - l a w  
+ 
