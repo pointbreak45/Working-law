@@ -1,0 +1,252 @@
+# ================================================
+# Indian Legal System - Comprehensive .gitignore
+# ================================================
+
+# ===== PYTHON ===== 
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# ===== NODE.JS / REACT ===== 
+# Dependencies
+frontend/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Production build
+frontend/build/
+frontend/dist/
+
+# React environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Package lock files (keep for consistency)
+# frontend/package-lock.json
+# frontend/yarn.lock
+
+# ===== AI/ML MODELS & DATA =====
+# Large model files
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.model
+
+# Vector databases and indexes
+dataset/vector-database/*.index
+dataset/vector-database/*.bin
+dataset/vector-database/*.faiss
+dataset/vector-database/legal_docs_index.index
+dataset/vector-database/legal_docs_index_metadata.json
+
+# Trained models
+dataset/models/fine_tuned_*
+dataset/models/*.pt
+dataset/models/*.pth
+dataset/models/*.bin
+dataset/models/*.safetensors
+
+# Training data and embeddings (large generated files)
+dataset/training-data/embeddings/*.npy
+dataset/training-data/embeddings/*.npz
+dataset/training-data/processed-chunks/
+dataset/training-data/qa-pairs/generated_*
+
+# Processed data (can be regenerated)
+dataset/processed-data/processed_legal_docs.json
+
+# Checkpoints
+backend/checkpoints/
+checkpoints/
+
+# ===== LOGS & TEMP FILES =====
+# System logs
+*.log
+logs/
+backend/system.log
+backend/*.log
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# ===== OS SPECIFIC =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.nfs*
+
+# ===== DEVELOPMENT TOOLS =====
+# Editor backups
+*.swp
+*.swo
+*.*~
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files with secrets
+config.local.*
+*.secret
+secrets.*
+.secrets/
+
+# ===== PROJECT SPECIFIC =====
+# Backup files
+*.backup
+*.bak
+dataset/legal-documents/*.backup
+
+# Test outputs and experiments
+test_outputs/
+demo_outputs/
+experiments/
+
+# Development and debug scripts
+dev_*.py
+debug_*.py
+test_*.py
+
+# Root level test and demo files (move to backend/ if needed)
+test_api_direct.py
+test_article*.py
+test_current_server.py
+test_json_query.py
+demo.py
+final_demo.py
+
+# System logs in root
+system.log
+
+# API keys and sensitive config
+backend/.env
+backend/config.local.json
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# ===== ARCHIVES & LARGE FILES =====
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Large AI model files
+*.bin
+*.safetensors
+*.gguf
+
+# ================================================
+# IMPORTANT: What this .gitignore preserves:
+# - Source JSON legal documents (your core data)
+# - Source code (Python, React, etc.)
+# - Configuration templates
+# - Documentation
+# - Requirements files
+#
+# What it excludes:
+# - Large regeneratable AI models and vector databases
+# - Processed data (can be regenerated from source)
+# - Logs, temp files, and cache
+# - OS-specific and IDE files
+# - Node modules and build artifacts
+# ================================================
